@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Aguinaldo</title>
+    <link rel="stylesheet" href="css/index.css"> 
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container mt-5">
+        <div class="card shadow-lg">
+            <div class="card-header bg-primary text-white">
+                <h1 class="h4 mb-0">Calculadora de Aguinaldo 💰</h1>
+            </div>
+            <div class="card-body">
+                <form id="aguinaldoForm">
+                    <div class="mb-3">
+                        <label for="nombreEmpleado" class="form-label">Nombre del Empleado</label>
+                        <input type="text" class="form-control" id="nombreEmpleado" required
+                            placeholder="Ej. Juan Pérez">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="sueldoMensual" class="form-label">Sueldo Mensual ($)</label>
+                        <input type="number" class="form-control" id="sueldoMensual" required min="1" step="0.01"
+                            placeholder="Ej. 5000">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mesesTrabajados" class="form-label">Meses Trabajados (Total)</label>
+                        <input type="number" class="form-control" id="mesesTrabajados" required min="1" step="1"
+                            placeholder="Ej. 8">
+                    </div>
+
+                    <div class="col-12 mt-4">
+                        <button type="submit" class="btn btn-success btn-lg w-100">Calcular Aguinaldo</button>
+                    </div>
+                </form>
+
+                <hr class="mt-4">
+
+                <div id="resultado" class="mt-4 p-3 border rounded" style="display: none;">
+                    <h2 class="h5">Resultados del Cálculo</h2>
+                    <p><strong>Empleado:</strong> <span id="resNombre"></span></p>
+                    <p><strong>Sueldo Mensual:</strong> $<span id="resSueldoBase"></span></p>
+                    <p><strong>Total por Aguinaldo (Extras):</strong> $<span id="resAguinaldo"></span></p>
+                    <p class="h4 text-primary"><strong>TOTAL A PAGAR (Sueldo + Aguinaldo):</strong> $<span
+                            id="resTotalPagar"></span></p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <script src="js/try.js"></script> 
+</body>
+
+</html>
